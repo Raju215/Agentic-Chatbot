@@ -1,0 +1,17 @@
+# ── Core LLM & Agent framework ──────────────────────────────────────────────
+langchain                  # base LangChain abstractions
+langgraph                  # stateful graph-based agent orchestration
+langchain_core             # shared primitives (messages, runnables, prompts)
+langchain_community        # community tools (TavilySearchResults, etc.)
+langchain_groq             # Groq LLM wrapper (llama-3.1-8b-instant, etc.)
+langchain_openai           # OpenAI wrapper (optional; for embeddings or GPT)
+
+# ── Tools ────────────────────────────────────────────────────────────────────
+tavily-python              # Tavily web search API
+faiss-cpu                  # vector store (for RAG use cases)
+
+# ── UI ───────────────────────────────────────────────────────────────────────
+streamlit                  # web UI framework
+
+# ── Utilities ────────────────────────────────────────────────────────────────
+python-dotenv              # load .env for local API key management
